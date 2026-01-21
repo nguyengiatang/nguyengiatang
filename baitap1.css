@@ -1,0 +1,290 @@
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: 16px;
+  color: #334155;
+  background-color: #f9f9f9;
+}
+
+/* Header */
+header {
+  background-color: #fff;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Container */
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.d-flex{
+    display: flex;
+}
+
+.justify-between{
+    justify-content: space-between;
+    /* chỉ chia các phần tử với nhau và vẫn gắn với lề */
+}
+.items-center{
+    align-items: center;
+}
+
+/* Logo */
+.header-logo {
+  align-items: center;
+  gap: 10px;
+}
+
+.header-logo img {
+  width: 60px;
+  height: auto;
+}
+
+.header-logo strong {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #334155;
+}
+/* menu cho sản phẩm  */
+/* Dropdown cha */
+.has-dropdown {
+  position: relative;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;          /* nằm ngay dưới nav-link */
+  left: 0;
+  background-color: white; 
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  display: none;      /* ẩn mặc định */
+  min-width: 220px;
+  padding: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+/* Hiện dropdown khi hover vào li cha */
+.has-dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Item trong dropdown */
+.dropdown-menu li {
+  margin: 6px 0;
+  list-style: none;
+}
+
+/* Link trong dropdown */
+.dropdown-menu a {
+  display: flex;
+  align-items: center;
+  gap: 10px;              /* khoảng cách giữa ảnh và chữ */
+  text-decoration: none;
+  color: #334155;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  background-color: #ffffff;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Ảnh trong dropdown */
+.dropdown-menu img {
+  width: 32px;
+  height: 32px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Hover vào item */
+.dropdown-menu a:hover {
+  background-color: #15803d47; /* nền xanh đậm */
+
+}
+
+/* Navigation */
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 300;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+  font-size: 14px;
+}
+/* Hover cho menu item */
+.nav-link:hover {
+  background-color: #15803d47;
+}
+.nav-link-gray {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 300;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+  font-size: 14px;
+}
+
+.nav-link-gray:hover {
+  background-color: #bbbbbb1b;
+}
+/* Trang chủ */
+.nav-link.text-primary {
+  background-color: #ffffff; /* nền trắng */
+  border-bottom: 3px solid #15803d; /* gạch chân dưới */
+  color: #15803d;
+  font-weight: 400;
+}
+
+/* Buttons */
+.header-btn,
+.nav-link.btn-login {
+  padding: 8px 16px;
+  background-color: #15803d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 400;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.header-btn:hover,
+.nav-link.btn-login:hover {
+  background-color: #0f6a31;
+}
+.hero-img {
+  width: 100%;       /* đúng bằng chiều rộng viewport */
+  overflow-x: hidden; /* chặn tràn ngang */
+}
+
+.hero-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+ 
+}
+.font{
+    font-size: 80px;
+}
+
+.gap-x-2 {
+  column-gap: 0.5rem; /* khoảng cách ngang giữa các phần tử */
+}
+.text-6xl {
+    font-size: 3.75rem;
+    color: black;
+    font-family: 'Chakra Petch', sans-serif;
+ }
+.row { 
+     display: flex;
+     flex-wrap: wrap; 
+     margin: 0 30px;
+     gap: 16px;
+} 
+.col-3 {
+    flex: 1 1 calc(25% - 12px);
+    box-sizing: border-box;
+}
+
+/* phần card */
+.product-card {
+  background-color: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  font-family: 'Chakra Petch', sans-serif;
+  height: 100%;
+}
+
+.product-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+   border-radius: 6px;
+  transition: transform 0.2s;
+}
+
+.product-info {
+  padding: 20px;
+  transition: transform 0.4s;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-name {
+  font-size: 20px;
+  font-weight: bold;
+  height: 80px;
+  margin-bottom: 10px;
+}
+
+.product-specs {
+  font-size: 14px;
+  font-weight: normal;
+  margin-bottom: 8px;
+}
+
+
+.product-desc {
+  font-size: 16px;
+  margin-bottom: 12px;
+  flex-grow: 1;
+}
+
+.add-to-cart {
+  font-size: 14px;
+  padding: 8px 12px;
+  background-color: #15803d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.2s ease;
+}
+
+.add-to-cart:hover {
+  background-color: #0f6a31;
+}
+
+.add-to-cart:active {
+  box-shadow: 0 0 0 3px rgba(21, 128, 61, 0.4);
+  transform: scale(0.98);
+}
+
+.add-to-cart:focus {
+  outline: 2px solid #03d450;
+  outline-offset: 2px;
+}
+.product-card:hover img { 
+    transform: scale(1.05); /* phóng to ảnh nhẹ */ 
+} 
+.product-card:hover .product-info { 
+    transform: translateY(-4px); /* đẩy text lên trên */ 
+}
